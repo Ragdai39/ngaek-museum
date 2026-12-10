@@ -124,3 +124,12 @@ section>p{margin-bottom:14px;max-width:900px}
 
 .framed.static{pointer-events:none;user-select:none}
 .framed.static img{transition:none;filter:none}
+
+/* Карточка князя: небольшая и закреплена при прокрутке */
+.prince-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:44px;align-items:start}
+.prince-card{position:sticky;top:calc(var(--hh,92px) + 70px)}
+.prince-card .framed img{border-width:6px;width:100%}
+.prince-card figcaption{font-size:13px}
+.prince-body>p{margin-bottom:16px}
+.prince-body .cols{columns:1}
+@media(max-width:800px){.prince-layout{grid-template-columns:1fr;gap:20px}.prince-card{position:static;max-width:200px;margin:0 auto}}
